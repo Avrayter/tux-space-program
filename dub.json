@@ -1,0 +1,9 @@
+{
+	"authors": [
+		"Avrayter"
+	],
+	"copyright": "Copyright © 2026, Avrayter",
+	"description": "KSP-esque libre game",
+	"license": "GPL-3.0-or-later",
+	"name": "tux-space-program"
+}

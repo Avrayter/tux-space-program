@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/tux-space-program
+tux-space-program.so
+tux-space-program.dylib
+tux-space-program.dll
+tux-space-program.a
+tux-space-program.lib
+tux-space-program-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
